@@ -99,7 +99,7 @@ body {
     border-radius: 10px;
 }
 
-/* OPEN IMAGES */
+/* FINAL IMAGE */
 .open-img {
     width: 220px;
     border-radius: 10px;
@@ -129,7 +129,7 @@ function enterSite() {
     document.getElementById("mainPage").style.display = "block";
 }
 
-/* HEARTS */
+/* HEARTS ANIMATION */
 function createHearts() {
     let h = document.createElement("div");
     h.className = "heart";
@@ -141,6 +141,7 @@ function createHearts() {
 }
 setInterval(createHearts,300);
 
+/* SHOW FINAL */
 function showContent(id){
     document.getElementById(id).classList.toggle("hidden");
 }
@@ -152,7 +153,7 @@ function showContent(id){
 
 <!-- ENTRY PAGE -->
 <div id="entryPage">
-    <img src="images/entry.jpg" onclick="enterSite()">
+    <img src="images/entry.jpg" alt="entry" onclick="enterSite()">
     <p>Tom & Jerry ❤️ (Click Me)</p>
 </div>
 
@@ -164,50 +165,41 @@ function showContent(id){
 <div class="letter">
 
 <!-- TOP IMAGE -->
-<img src="images/top.jpg" class="top-img">
+<img src="images/top.jpg" class="top-img" alt="top">
 
 <h2>Happy Birthday My Love ❤️</h2>
 
 <p>
-Happy Birthday, my love ❤️
+Happy Birthday, my love ❤️ <br><br>
 
-You are not just someone in my life… you are my everything 🥺
+You are not just someone in my life… you are my everything 🥺 <br><br>
 
-We have been together for 5 years now, and this is our 5th birthday together 💖
+We have been together for 5 years now, and this is our 5th birthday together 💖 <br><br>
 
-These years were not always easy…
-We had many fights, and sometimes we didn’t talk for months…
-We hurt each other, and we also cried a lot…
+These years were not always easy… <br>
+We had many fights, and sometimes we didn’t talk for months… <br>
+We hurt each other, and we also cried a lot… <br><br>
 
 There were more moments where we missed each other
-and felt the pain, than the times we truly laughed together 😔
+and felt the pain, than the times we truly laughed together 😔 <br><br>
 
-But still… through everything… you never left me ❤️
+But still… through everything… you never left me ❤️ <br><br>
 
 No matter how angry I get, or how much I hurt you with my words,
-you still choose me… every single time
+you still choose me… every single time <br><br>
 
-You always treat me like your baby 🥺
-Even when I hurt you, you feel it deeply and care so much…
+You always treat me like your baby 🥺 <br>
+Even when I hurt you, you feel it deeply and care so much… <br><br>
 
 You may not always express that you miss me,
-but I can see it in your actions… even in your silence and anger
+but I can see it in your actions… even in your silence and anger <br><br>
 
-You have done so much for me…
-You work hard, you struggle, and you think twice before spending on yourself…
-But when it comes to me, you never hesitate 💖
+You have done so much for me… 💖 <br>
+You work hard, you struggle… but for me, you never hesitate ❤️ <br><br>
 
-Whenever you come to see me, you never come empty-handed…
-There is always a Kinder Joy waiting for me 😭❤️
+There is always a Kinder Joy waiting for me 😭❤️ <br><br>
 
-You remember every little thing I like…
-and you make sure I get it without even asking
-
-Just by looking at my face, you understand how I feel…
-Even from my voice, you can sense my mood 🥺
-
-You are my gundupaiya… buttu… mama… tom…
-kulobjamun… payasam… thanga katti 💕
+You understand me just by my face or voice 🥺 <br><br>
 
 I love you… always ❤️
 </p>
@@ -215,46 +207,26 @@ I love you… always ❤️
 <h3>Our Memories 📸</h3>
 
 <div class="gallery">
-
-    <div class="mem-item">
-        <img src="images/dec18.jpg">
-        <p><i>December 18</i></p>
-    </div>
-
-    <div class="mem-item">
-        <img src="images/march26.png">
-        <p><i>First Meet🥺</i></p>
-    </div>
-
-    <div class="mem-item">
-        <img src="images/photo3.jpg">
-        <p><i>First Birthday ❤️</i></p>
-    </div>
-     <div class="mem-item">
-        <img src="images/sep13.jpg">
-        <p><i>First</i> </p>
-    </div>
-     <div class="mem-item">
-        <img src="images/photo1.jpg">
-        <p><i>Rose</i></p>
-    </div>
+    <img src="images/dec18.jpg" alt="">
+    <img src="images/march26.png" alt="">
+    <img src="images/photo3.jpg" alt="">
+    <img src="images/sep13.jpg" alt="">
+    <img src="images/photo1.jpg" alt="">
 </div>
 
 <h3>Final ❤️</h3>
 <button onclick="showContent('final')">Click Me</button>
 
 <div id="final" class="hidden">
-    <img src="images/us.jpeg" class="open-img">
-
+    <img src="images/us.jpeg" class="open-img" alt="">
     <p>
-    Love you so much da Papa ❤️  
-    I will never leave you… trust me 🥺  
+    Love you so much da Papa ❤️ <br>
+    I will never leave you… trust me 🥺 <br>
     Till my last breath, I will always be with you 💖
     </p>
 </div>
 
 </div>
-
 </div>
 
 </body>
