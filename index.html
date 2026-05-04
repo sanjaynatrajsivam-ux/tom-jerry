@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday My Love ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ENTRY PAGE */
+#entryPage {
+    height: 100vh;
+    background: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+#entryPage img {
+    width: 260px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#entryPage p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* MAIN PAGE */
+#mainPage {
+    display: none;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    overflow-x: hidden;
+}
+
+/* HEARTS */
+.heart {
+    position: fixed;
+    top: -10px;
+    color: red;
+    animation: fall linear infinite;
+    font-size: 18px;
+}
+@keyframes fall {
+    to { transform: translateY(100vh); }
+}
+
+/* CUPID */
+.cupid {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 20px;
+    animation: float 2s infinite;
+}
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* LETTER */
+.letter {
+    background: #fff;
+    color: #333;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.2);
+    line-height: 1.8;
+    text-align: left;
+}
+
+/* TOP IMAGE */
+.top-img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+}
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* OPEN IMAGES */
+.open-img {
+    width: 220px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* HIDE */
+.hidden {
+    display: none;
+}
+</style>
+
+<script>
+function enterSite() {
+    document.getElementById("entryPage").style.display = "none";
+    document.getElementById("mainPage").style.display = "block";
+}
+
+/* HEARTS */
+function createHearts() {
+    let h = document.createElement("div");
+    h.className = "heart";
+    h.innerHTML = "❤️";
+    h.style.left = Math.random()*100 + "vw";
+    h.style.animationDuration = (Math.random()*3+2)+"s";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),5000);
+}
+setInterval(createHearts,300);
+
+function showContent(id){
+    document.getElementById(id).classList.toggle("hidden");
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- ENTRY PAGE -->
+<div id="entryPage">
+    <img src="images/entry.jpg" onclick="enterSite()">
+    <p>Tom & Jerry ❤️ (Click Me)</p>
+</div>
+
+<!-- MAIN PAGE -->
+<div id="mainPage">
+
+<div class="cupid">💘</div>
+
+<div class="letter">
+
+<!-- TOP IMAGE -->
+<img src="images/top.jpg" class="top-img">
+
+<h2>Happy Birthday My Love ❤️</h2>
+
+<p>
+Happy Birthday, my love ❤️
+
+You are not just someone in my life… you are my everything 🥺
+
+We have been together for 5 years now, and this is our 5th birthday together 💖
+
+These years were not always easy…
+We had many fights, and sometimes we didn’t talk for months…
+We hurt each other, and we also cried a lot…
+
+There were more moments where we missed each other
+and felt the pain, than the times we truly laughed together 😔
+
+But still… through everything… you never left me ❤️
+
+No matter how angry I get, or how much I hurt you with my words,
+you still choose me… every single time
+
+You always treat me like your baby 🥺
+Even when I hurt you, you feel it deeply and care so much…
+
+You may not always express that you miss me,
+but I can see it in your actions… even in your silence and anger
+
+You have done so much for me…
+You work hard, you struggle, and you think twice before spending on yourself…
+But when it comes to me, you never hesitate 💖
+
+Whenever you come to see me, you never come empty-handed…
+There is always a Kinder Joy waiting for me 😭❤️
+
+You remember every little thing I like…
+and you make sure I get it without even asking
+
+Just by looking at my face, you understand how I feel…
+Even from my voice, you can sense my mood 🥺
+
+You are my gundupaiya… buttu… mama… tom…
+kulobjamun… payasam… thanga katti 💕
+
+I love you… always ❤️
+</p>
+
+<h3>Our Memories 📸</h3>
+
+<div class="gallery">
+
+    <div class="mem-item">
+        <img src="d:\him\images\dec18.jpg">
+        <p><i>December 18</i></p>
+    </div>
+
+    <div class="mem-item">
+        <img src="D:\him\images\march26.png">
+        <p><i>First Meet🥺</i></p>
+    </div>
+
+    <div class="mem-item">
+        <img src="D:\him\images\photo3.jpg">
+        <p><i>First Birthday ❤️</i></p>
+    </div>
+     <div class="mem-item">
+        <img src="D:\him\images\sep13.jpg">
+        <p><i>First</i> </p>
+    </div>
+     <div class="mem-item">
+        <img src="D:\him\images\photo1.jpg">
+        <p><i>Rose</i></p>
+    </div>
+</div>
+
+<h3>Final ❤️</h3>
+<button onclick="showContent('final')">Click Me</button>
+
+<div id="final" class="hidden">
+    <img src="D:\him\images\us.jpeg" class="open-img">
+
+    <p>
+    Love you so much da Papa ❤️  
+    I will never leave you… trust me 🥺  
+    Till my last breath, I will always be with you 💖
+    </p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
